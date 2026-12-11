@@ -35,7 +35,7 @@ Open to junior and internship roles in cloud, networking and IT operations.
 
 ## Experience
 
-**Tirana ICT Academy:** assist the network and cybersecurity professor and teach classes when he is away; fix server and switch issues; handle support tickets.
+**Tirana ICT Academy:** assist the network and cybersecurity professor and cover classes when the professor is away; fix server and switch issues; handle support tickets.
 
 ## Certifications in progress
 
