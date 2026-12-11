@@ -10,7 +10,6 @@
 
 <p align="center">
   <a href="mailto:fabianhaxhiaj22@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-  <img src="https://img.shields.io/badge/Tirana%2C_Albania-0f2027?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Tirana, Albania">
   <img src="https://img.shields.io/badge/Open_to-Internships-2ea44f?style=for-the-badge" alt="Open to internships">
 </p>
 
