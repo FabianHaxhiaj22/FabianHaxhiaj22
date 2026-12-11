@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Fabian%20Haxhiaj&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Cloud%20%26%20Networking%20%C2%B7%20Computer%20Science%20at%20Polis%20University%2C%20Tirana&descAlignY=58&descSize=16" alt="Fabian Haxhiaj" width="100%">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Fabian%20Haxhiaj&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Cloud%20and%20Networking&descAlignY=58&descSize=20" alt="Fabian Haxhiaj" width="100%">
 </p>
 
 <p align="center">
@@ -15,7 +15,6 @@
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=FabianHaxhiaj22&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" alt="GitHub stats" height="165">
   <img src="https://streak-stats.demolab.com/?user=FabianHaxhiaj22&theme=tokyonight&hide_border=true" alt="GitHub streak" height="165">
 </p>
 
@@ -51,12 +50,6 @@
 - **Networking:** TCP/IP · subnetting and VLSM · routing · switching · DNS · Cisco
 - **Operations:** Docker · Prometheus · Grafana · GitHub Actions · Git · ticketing
 - **Also:** Python · Windows, Microsoft 365, Active Directory
-
-## 📊 Languages
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=FabianHaxhiaj22&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages" height="150">
-</p>
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=110&section=footer" alt="" width="100%">
